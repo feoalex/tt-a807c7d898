@@ -14,7 +14,7 @@
   }
 
   // автосохранение: черновик в браузере устройства + запись в папку, если она уже выбрана
-  var DRAFT = 'toptyzhka-draft:';
+  var DRAFT = 'toptyzhka-draft:r' + (document.body.getAttribute('data-revision') || '0') + ':';
   var origHtml = new Map();
   var restored = 0;
   blocks.forEach(function (rb) {
