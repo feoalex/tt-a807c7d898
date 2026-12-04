@@ -1,5 +1,5 @@
 {
- "revision": 220,
+ "revision": 250,
  "manifest": [
   {
    "page": "glavnaya",
@@ -391,6 +391,14 @@
    "label": "Блок qQifYqpR"
   },
   {
+   "page": "voprosy",
+   "file": "13-5gh3RkVK.html",
+   "id": "5gh3RkVK",
+   "type": "html",
+   "style_only": true,
+   "label": "Блок 5gh3RkVK"
+  },
+  {
    "page": "yasli-stavropol",
    "file": "01-AbSRHazy.html",
    "id": "AbSRHazy",
@@ -477,6 +485,14 @@
    "type": "html",
    "style_only": true,
    "label": "Блок ayMdqFTR"
+  },
+  {
+   "page": "yasli-stavropol",
+   "file": "12-59fzwaRW.html",
+   "id": "59fzwaRW",
+   "type": "html",
+   "style_only": true,
+   "label": "Блок 59fzwaRW"
   },
   {
    "page": "podgotovka-k-shkole",
@@ -567,6 +583,14 @@
    "label": "Блок tWwWmsmp"
   },
   {
+   "page": "podgotovka-k-shkole",
+   "file": "12-eqrvKGik.html",
+   "id": "eqrvKGik",
+   "type": "html",
+   "style_only": true,
+   "label": "Блок eqrvKGik"
+  },
+  {
    "page": "sad-v-subbotu",
    "file": "01-ekmkqFPt.html",
    "id": "ekmkqFPt",
@@ -653,6 +677,14 @@
    "type": "html",
    "style_only": true,
    "label": "Блок DeAZAQyG"
+  },
+  {
+   "page": "sad-v-subbotu",
+   "file": "12-zuFFcsRa.html",
+   "id": "zuFFcsRa",
+   "type": "html",
+   "style_only": true,
+   "label": "Блок zuFFcsRa"
   },
   {
    "page": "tseny",
@@ -751,12 +783,20 @@
    "label": "Блок Rp3BvuZp"
   },
   {
+   "page": "tseny",
+   "file": "13-aLq6ixsC.html",
+   "id": "aLq6ixsC",
+   "type": "html",
+   "style_only": true,
+   "label": "Блок aLq6ixsC"
+  },
+  {
    "page": "politika",
    "file": "01-eCzRzUv7.html",
    "id": "eCzRzUv7",
    "type": "html",
    "style_only": false,
-   "label": "Политика конфиденциальности"
+   "label": "Политика в отношении обработки персональных данных"
   },
   {
    "page": "soglasie",
@@ -773,6 +813,54 @@
    "type": "html",
    "style_only": false,
    "label": "Спасибо, я записала вас на просмотр!"
+  },
+  {
+   "page": "adaptaciya-v-detskom-sadu",
+   "file": "01-8GxP4syD.html",
+   "id": "8GxP4syD",
+   "type": "html",
+   "style_only": false,
+   "label": "Адаптация ребёнка в детском саду: как это проходит у нас"
+  },
+  {
+   "page": "adaptaciya-v-detskom-sadu",
+   "file": "02-zmeeBL22.html",
+   "id": "zmeeBL22",
+   "type": "html",
+   "style_only": true,
+   "label": "Блок zmeeBL22"
+  },
+  {
+   "page": "detskiy-sad-26-mikrorayon",
+   "file": "01-caiQEmpz.html",
+   "id": "caiQEmpz",
+   "type": "html",
+   "style_only": false,
+   "label": "Частный детский сад в 26 микрорайоне Ставрополя"
+  },
+  {
+   "page": "detskiy-sad-26-mikrorayon",
+   "file": "02-W3pQhVPA.html",
+   "id": "W3pQhVPA",
+   "type": "html",
+   "style_only": true,
+   "label": "Блок W3pQhVPA"
+  },
+  {
+   "page": "kontakty",
+   "file": "01-rGshw23v.html",
+   "id": "rGshw23v",
+   "type": "html",
+   "style_only": false,
+   "label": "Контакты частного детского сада «Топтыжка»"
+  },
+  {
+   "page": "kontakty",
+   "file": "02-WJcdRptq.html",
+   "id": "WJcdRptq",
+   "type": "html",
+   "style_only": true,
+   "label": "Блок WJcdRptq"
   }
  ],
  "pages": [
@@ -786,31 +874,31 @@
    "voprosy",
    "Вопросы родителей о частном детском саде в Ставрополе",
    "voprosy",
-   12
+   13
   ],
   [
    "yasli-stavropol",
    "Частные ясли в Ставрополе",
    "yasli-stavropol",
-   11
+   12
   ],
   [
    "podgotovka-k-shkole",
    "Подготовка к школе в Ставрополе",
    "podgotovka-k-shkole",
-   11
+   12
   ],
   [
    "sad-v-subbotu",
    "Детский сад в субботу в Ставрополе",
    "sad-v-subbotu",
-   11
+   12
   ],
   [
    "tseny",
    "Цены на частный детский сад в Ставрополе",
    "tseny",
-   12
+   13
   ],
   [
    "politika",
@@ -829,6 +917,24 @@
    "Спасибо за запись на просмотр",
    "spasibo",
    1
+  ],
+  [
+   "adaptaciya-v-detskom-sadu",
+   "Адаптация в детском саду",
+   "adaptaciya-v-detskom-sadu",
+   2
+  ],
+  [
+   "detskiy-sad-26-mikrorayon",
+   "Детский сад в 26 микрорайоне",
+   "detskiy-sad-26-mikrorayon",
+   2
+  ],
+  [
+   "kontakty",
+   "Контакты",
+   "kontakty",
+   2
   ]
  ]
 }
